@@ -11,4 +11,4 @@ Harris is a strategy game based around the actions of RAF Bomber Command in the 
 ## About the project
 
 * [[Roadmap]]
-* [[Contributions needed]]
+* [[Contributions needed]] - how you can help

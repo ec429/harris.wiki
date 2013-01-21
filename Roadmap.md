@@ -8,6 +8,7 @@ Also, specific tasks go in the issue tracker.
 The first big aim is to get all the key gameplay features through to 1945 at least partially implemented.
 
 * Start points.  At present you have to start at 03-09-1939, which is part of why most features after about 1943 aren't implemented yet.
+  * Actually, I _have_ created .sav files for two later start points (15-05-1940 and 14-02-1942), but they're probably not balanced, and there's no 'Set Up New Game' support for them yet; you have to load them directly.
 * _Tame Boar_ fighter control.  In particular, guessing a target and devising an interception plan; this is going to take better AI than I'm used to designing.
   * There are also some other AI issues (like fighter production and bomber routeing) whose current implementations are rather dumb, but just about good enough for a first version.
 * Window.  As well as working out how it will behave, it will also need some UI work (both control and watch).

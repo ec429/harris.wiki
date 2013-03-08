@@ -2,6 +2,8 @@
 * A good AI coder is needed for German fighter control (both to implement Tame Boar and to improve Himmelbett).
   * Other parts of the existing AI also need improvement, notably German fighter production and the generation of bomber routes.
 * A system that uses the change history of the data files to up-convert old savegames when entities (eg. targets) are added would be useful.
+* Some way of tracking stats (see also Milestone: Stats And Scores in the [[Roadmap]]), so that playtesters can send back data which can then be used to improve balance.
+  * Maybe embed an event list ('bomber of type 3 bought', 'bomber of type 1 dropped 21000 leaflets on target 17', 'bomber of type 0 destroyed (damage: fighter 2.5, flak 8.7)', &c.) into the save file, from which stats can then be generated later.  Important to capture the right set of events, so that the info we want can be determined.
 
 ## Art
 * The navaid icons could stand to be improved; at the moment they're only useful if you already know what they are (they're not readily discoverable).
@@ -16,3 +18,4 @@
 
 ## Interface
 * The current interface isn't all that discoverable.  As a stereotypical UN*X developer, I'm not very good at user interfaces for non-technical end-users; plus, some of the interface elements were designed around what was easy to implement, rather than what would make a good UI.
+  * Tooltips might be a nice way to help with that, but could be tricky to bolt onto libatg.  (Perhaps use a status bar as per Spiffy?)

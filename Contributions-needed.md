@@ -18,4 +18,4 @@
 ## Interface
 * The current interface isn't all that discoverable.  As a stereotypical UN*X developer, I'm not very good at user interfaces for non-technical end-users; plus, some of the interface elements were designed around what was easy to implement, rather than what would make a good UI.
   * Tooltips might be a nice way to help with that, but could be tricky to bolt onto libatg.  (Perhaps use a status bar as per Spiffy?)
-* There should be some way of presenting game statistics (including graphs) to the user.  This could be a separate program, but it would be _nice_ if it were done inside the game.
+* There should be some front-end GUI for browsing game statistics (including graphs).  This could be a separate program, but it would be _nice_ if it were done inside the game.  (At the moment you have to manually run Python scripts on the save file)

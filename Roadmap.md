@@ -29,7 +29,7 @@ For instance, the player might want statistics that allow the following question
 * What proportion of aircrews finish their tour of 30 ops?  How does this vary by aircraft type?
 * How do the various causes of losses compare?  Do fighters get a bigger share when I raid more distant targets?  Is radar-predicted flak a major danger?
 
-Most of these should be computable from the event logs now embedded in every save file.
+Most of these should be computable from the event logs now embedded in every save file.  Several graphs are already provided by Python scripts in the stats/ directory.
 
 ## Milestone: Seasonal Effects and Other Weather Improvements
 Two key things should depend on the time of year:

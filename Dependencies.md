@@ -5,6 +5,8 @@
   * libsdl-image1.2-dev
   * libsdl-ttf2.0-0
   * libsdl-ttf2.0-dev
+  * libsdl-gfx1.2-4
+  * libsdl-gfx1.2-dev
 * libatg.  Can be found [on ec429's github](https://github.com/ec429/libatg).
   * This in turn requires the Liberation Mono font, which Debian users can get from the package "fonts-liberation".
 * matplotlib.  Needed for generating the graphs in the stats/ directory, but not used by the main game binary.  Can be found at http://matplotlib.org.  For debian, get the package python-matplotlib.

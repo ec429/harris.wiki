@@ -9,9 +9,9 @@ The first big aim is to get all the key gameplay features through to 1945 at lea
 
 * Start points.  At present you have to start at 03-09-1939, which is part of why most features after about 1943 aren't implemented yet.
   * Actually, I _have_ created .sav files for two later start points (15-05-1940 and 14-02-1942), but they're probably not balanced, and there's no 'Set Up New Game' support for them yet; you have to load them directly.
-* _Tame Boar_ fighter control.  In particular, guessing a target and devising an interception plan; this is going to take better AI than I'm used to designing.
+* DONE: _Tame Boar_ fighter control.  In particular, guessing a target and devising an interception plan; this is going to take better AI than I'm used to designing.
   * There are also some other AI issues (like fighter production and bomber routeing) whose current implementations are rather dumb, but just about good enough for a first version.
-* Window.  As well as working out how it will behave, it will also need some UI work (both control and watch).
+* Window.  Basic behaviour is implemented (as far as Tame Boar is concerned), but a UI to control its usage is still needed (ie. diversionary raids Windowing more heavily).
 * Gee-H.  In principle, this could be simple - if I'm happy with "unlimited concurrent users".  However, accuracy demands "limited but more than Oboe gets" and "unequipped planes can follow a Gee-H bomber's lead".
 * Game-end conditions.  Low morale/confid should lose, and reaching VE day should win (though, long-term, the intention is to have some kind of score that's counted up at VE day, to measure how well you won).
 * 1944+ changes to targets.  Liberation of cities; invasion-related targets; V-weapon targets; Operation Manna.

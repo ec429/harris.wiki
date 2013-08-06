@@ -1,5 +1,5 @@
 ## Code
-* A good AI coder is needed for German fighter control (both to implement Tame Boar and to improve Himmelbett).
+* A good AI coder is needed to improve German fighter control (Tame Boar and Himmelbett).
   * Other parts of the existing AI also need improvement, notably German fighter production and the generation of bomber routes.
 * A system that uses the change history of the data files to up-convert old savegames when entities (eg. targets) are added would be useful.
 

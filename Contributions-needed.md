@@ -8,6 +8,11 @@
 * An icon may be needed for Window.
 * Various other groups of game entities (fighters are the obvious example) ought to have UI representation, at which point having art for them would be desirable.
 
+## Text
+* The target flavour text in `dat/intel` is incomplete and needs filling out.
+* Some of the other flavour texts in `dat/texts` are a little too brief and could stand to be extended.
+* Beware of the 115-column limit!  The text screen doesn't auto-wrap!
+
 ## Playtesting
 * Overall difficulty balance: a competent player should be able to match the actual historical results.  A skilled player should be able to do quite a bit better (since, unlike in real life, when you apply experience from last time you played, you're fighting the _same_ war rather than the _last_ war).
 * Balance between mechanics: no individual mechanic should be broken.  For instance, minelaying shouldn't be pointless, but nor should it be so valuable that spending six years doing nothing but lay mines is a good strategy.  (Not even if it historically _would_ have been a good strategy; maybe it would, but it's _boring_!)

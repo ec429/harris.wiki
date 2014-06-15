@@ -2,16 +2,16 @@
 * A good AI coder is needed to improve German fighter control (Tame Boar and Himmelbett).
   * Other parts of the existing AI also need improvement, notably German fighter production and the generation of bomber routes.
 * A system that uses the change history of the data files to up-convert old savegames when entities (eg. targets) are added would be useful.
+* A better weather model would be nice, maybe one producing winds as well which could then input into navigation.
 
 ## Art
 * The navaid icons could stand to be improved; at the moment they're only useful if you already know what they are (they're not readily discoverable).
 * An icon may be needed for Window.
-* Various other groups of game entities (fighters are the obvious example) ought to have UI representation, at which point having art for them would be desirable.
 
 ## Text
 * The target flavour text in `dat/intel` is incomplete and needs filling out.
 * Some of the other flavour texts in `dat/texts` are a little too brief and could stand to be extended.
-* Beware of the 115-column limit!  The text screen doesn't auto-wrap!
+* Beware of the column limit!  Text boxes don't auto-wrap!
 
 ## Playtesting
 * Overall difficulty balance: a competent player should be able to match the actual historical results.  A skilled player should be able to do quite a bit better (since, unlike in real life, when you apply experience from last time you played, you're fighting the _same_ war rather than the _last_ war).
@@ -24,3 +24,6 @@
 * The current interface isn't all that discoverable.  As a stereotypical UN*X developer, I'm not very good at user interfaces for non-technical end-users; plus, some of the interface elements were designed around what was easy to implement, rather than what would make a good UI.
   * Tooltips might be a nice way to help with that, but could be tricky to bolt onto libatg.  (Perhaps use a status bar as per Spiffy?)
 * There should be some front-end GUI for browsing game statistics (including graphs).  This could be a separate program, but it would be _nice_ if it were done inside the game.  (At the moment you have to manually run Python scripts on the save file)
+
+## Packaging
+* If you are a packager for a Linux distribution, please consider packaging Harris.

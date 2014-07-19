@@ -1,6 +1,6 @@
 ## Other places to look
 
-Plans are scattered in many places: the file ['notes'](https://github.com/ec429/harris/blob/master/notes), the TODO block comment at the top of [harris.c](https://github.com/ec429/harris/blob/master/harris.c), items in the [game manual](https://github.com/ec429/harris/blob/master/howtoplay) tagged as [not implemented], and a file 'changes' which isn't in the repo, but details things I _want_ to change but which would break saves (it lives with my savegames, which seemed to make sense at the time).
+Plans are scattered in many places: the file ['notes'](https://github.com/ec429/harris/blob/master/notes), the TODO block comment at the top of [harris.c](https://github.com/ec429/harris/blob/master/harris.c), items in the [game manual](https://github.com/ec429/harris/blob/master/HOWTOPLAY) tagged as [not implemented], and a file 'changes' which isn't in the repo, but details things I _want_ to change but which would break saves (it lives with my savegames, which seemed to make sense at the time).
 
 Also, specific tasks go in the issue tracker.
 

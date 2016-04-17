@@ -3,7 +3,7 @@
   * Other parts of the existing AI also need improvement, notably German fighter production and the generation of bomber routes.
 * A system that uses the change history of the data files to generate data for upconvert.py when entities (eg. targets) are added would be useful.
 * A better weather model would be nice, maybe one producing winds as well which could then input into navigation.
-* Sun and Moon rise/set times should be modelled, so that (for instance) the moon only has an effect while above the horizon.  However, this would require determining the projection of the map.
+* Moon rise/set times should be modelled, so that the moon only has an effect while above the horizon.  However, the motion of the moon is a mathematician's nightmare.
 
 ## Art
 * The navaid icons could stand to be improved; at the moment they're only useful if you already know what they are (they're not readily discoverable).

@@ -33,6 +33,6 @@ Most of these should be computable from the event logs now embedded in every sav
 ## Milestone: Seasonal Effects and Other Weather Improvements
 Two key things should depend on the time of year:
 * The weather.  This includes fog-at-base, which should limit operations until FIDO is developed.
-* The length of the night (making long raids on summer nights risky).
+* DONE: The length of the night (making long raids on summer nights risky).
 
 In general, the weather model needs improving.  It's quite computationally expensive, yet gives pretty poor realism; it's only barely good enough for gameplay.  The actual algorithm (specifically the generation of macroscopic perturbances) is frankly embarrassing.  However, it was hangups about the weather model that delayed starting this project for years, and I don't think I can tackle it alone.
